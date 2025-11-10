@@ -1,27 +1,47 @@
 {
-  "name": "zh-helper",
-  "version": "0.1.0",
-  "private": true,
+  "name": "hanzi-study-tool",
+  "version": "1.0.0",
+  "description": "Complete offline Chinese learning tool with HSK 1-9 coverage, stroke animations, pinyin, and example sentences",
+  "keywords": ["chinese", "mandarin", "hanzi", "hsk", "learning", "offline", "stroke-order", "pinyin", "dictionary"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/hanzi-study-tool.git"
+  },
+  "private": false,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "setup": "node scripts/setup_data.mjs && node scripts/download_hsk_data.mjs",
+    "setup:hsk": "node scripts/download_hsk_data.mjs",
+    "setup:examples": "node scripts/download_tatoeba.mjs",
+    "setup:examples:hsk": "node scripts/download_hsk_examples_simple.mjs",
+    "setup:examples:full": "node scripts/download_full_tatoeba.mjs",
+    "download:strokes": "node scripts/download_all_strokes.mjs",
+    "download:chars": "node scripts/download_chars.mjs",
+    "verify": "node scripts/verify_hsk_coverage.mjs",
+    "build:dict": "node scripts/build_dicts.mjs",
+    "build:web": "next build",
+    "build:all": "pnpm setup:hsk && pnpm setup:examples:hsk && pnpm build:dict && pnpm build:web",
     "lint": "eslint"
   },
   "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "next": "16.0.1",
+    "pinyin": "^4.0.0",
     "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "next": "16.0.1"
+    "react-dom": "19.2.0"
   },
   "devDependencies": {
-    "babel-plugin-react-compiler": "1.0.0",
-    "typescript": "^5",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
+    "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.0.1"
+    "eslint-config-next": "16.0.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
