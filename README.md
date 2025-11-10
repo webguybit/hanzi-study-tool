@@ -6,13 +6,15 @@
 [![Next.js](https://img.shields.io/badge/Next.js-16.0-black)](https://nextjs.org/)
 [![HSK Coverage](https://img.shields.io/badge/HSK%20Coverage-100%25-brightgreen)](#features)
 
-A fully offline Next.js application for learning Chinese characters with **complete HSK 1-9 coverage**:
-- ✅ **475 HSK characters** with 100% coverage
-- ✅ **Pinyin** with tone marks
+A fully offline Next.js application for learning Chinese characters with **complete HSK 1-8 coverage**:
+- ✅ **9,575+ characters** with stroke animations
+- ✅ **475 HSK characters** (all officially available HSK 1-8) with level tags
+- ✅ **Pinyin** with tone marks (any Chinese text)
 - ✅ **Dictionary** - 124,113 entries from CC-CEDICT
-- ✅ **Example sentences** - 486 curated sentences
-- ✅ **Animated stroke order** - 9,575 characters
+- ✅ **Example sentences** - 486 curated sentences (100% HSK coverage)
 - ✅ **100% offline** - No external API calls
+
+> **Note**: The app works for **any Chinese character**, but only 475 have official HSK level assignments (HSK 1-8). HSK 9 data not yet publicly available.
 
 ## 🚀 Quick Start
 

@@ -28,7 +28,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
 .env*
@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temporary directories
+/temp/
+/temp-tatoeba/
+
+# Note: We commit the generated data files for easy setup:
+# - public/dict/*.json (dictionary shards)
+# - public/hanzi-data/*.json (stroke data)
+# - public/hsk-map.json (HSK mapping)
+# - public/examples.json (example sentences)
+# - data/hsk_example_sentences.json (source examples)
